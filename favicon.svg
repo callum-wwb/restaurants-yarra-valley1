@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Restaurants Yarra Valley">
+  <rect width="64" height="64" rx="14" fill="#1f3a2e"/>
+  <!-- Stylised wine glass (bowl + stem + base) representing wine country -->
+  <g fill="none" stroke="#d49264" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bowl -->
+    <path d="M21 14 C 21 28, 27 36, 32 36 C 37 36, 43 28, 43 14 Z" fill="#d49264" fill-opacity="0.18"/>
+    <!-- Wine line inside bowl -->
+    <path d="M23 20 C 26 22, 38 22, 41 20" stroke="#d49264" stroke-width="2.6" stroke-opacity="0.85" fill="none"/>
+    <!-- Stem -->
+    <line x1="32" y1="36" x2="32" y2="48"/>
+    <!-- Base -->
+    <line x1="24" y1="48" x2="40" y2="48"/>
+  </g>
+  <!-- Subtle leaf motif (top right) for "valley" hint -->
+  <path d="M48 16 C 52 18, 53 22, 50 24 C 47 22, 46 18, 48 16 Z" fill="#5a7855" fill-opacity="0.55"/>
+</svg>
