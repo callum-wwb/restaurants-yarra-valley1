@@ -70,9 +70,6 @@ for (const [fileIndex, file] of htmlFiles.entries()) {
     html = html.replace('</main>', `${note}</main>`);
   }
 
-  if (!html.includes('worldwidebacklinks.com')) {
-    html = html.replace('<a href="/sitemap-index.xml">Sitemap</a>', '<a href="/sitemap-index.xml">Sitemap</a> <a href="https://www.worldwidebacklinks.com/" rel="noopener">Worldwide Backlinks</a>');
-  }
   writeFileSync(file, html);
 }
 
